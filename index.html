@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>LOVE EXPERIENCE — يوسف & مريم</title>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="hearts-container" class="hearts-bg"></div>
+    <audio id="bg-music" loop><source src="song.mp3" type="audio/mpeg"></audio>
+
+    <!-- 1. شاشة القفل -->
+    <section id="lock-screen" class="full-screen">
+        <div class="top-meta"><span>PRIVATE · FOR TWO</span><span>Designer Mahmoud Nasser </span></div>
+        <div class="lock-content">
+            <div class="heart-circle pulse">♡</div>
+            <p class="en-sub">ONLY YOU</p>
+            <h1 class="main-title">قبل أن تبدأ القصة…</h1>
+            <p class="desc-text">هناك كلمة واحدة فقط تفتح هذا الباب. اكتبها، وكل ما بعدها لكِ وحدك.</p>
+            <div class="password-box">
+                <span class="key-icon">🗝️</span>
+                <input type="text" id="pass-input" placeholder="كلمة السر..." autocomplete="off">
+            </div>
+            <p class="hint-text">تلميح: الحب بالإنجليزية</p>
+            <p id="pass-error" class="error-msg"></p>
+            <button id="unlock-btn" class="primary-btn">افتح القصة</button>
+        </div>
+    </section>
+
+    <!-- 2. شاشة الغلاف والظرف الأول -->
+    <section id="intro-screen" class="full-screen hidden">
+        <div class="top-meta"><span>EST. FOR TWO</span><span>Designer Mahmoud Nasser </span></div>
+        <div id="cover-text-box" class="intro-content">
+            <p class="en-sub">A STORY MADE FOR TWO</p>
+            <h2 class="en-serif">There's a story I want<br>...you to remember</h2>
+            <p class="ar-serif">في قصة أحببتُ أن تتذكريها دائماً...</p>
+            <div class="gold-line"></div>
+            <button id="open-intro-env-btn" class="primary-btn">ابدأ قصتنا ↗</button>
+            <p class="small-hint">✉ اضغط لفتح الظرف · كل شيء يبدأ من هنا</p>
+        </div>
+        <div id="intro-envelope-wrapper" class="envelope-stage hidden">
+            <div class="royal-box" id="intro-envelope">
+                <div class="royal-glow"></div>
+                <div class="royal-card">
+                    <span class="en-tiny">FOR YOU, ALWAYS</span>
+                    <h2 class="names-title">يوسف & مريم</h2>
+                    <div class="thin-line"></div>
+                    <span class="card-heart">♥</span>
+                </div>
+                <div class="royal-door left-door"></div>
+                <div class="royal-door right-door"></div>
+                <div class="royal-seal" id="env-pin-btn">M</div>
+            </div>
+            <p class="en-sub" id="env-instruction">اضغط على الختم M لفتح البوابة</p>
+        </div>
+            
+        </div>
+    </section>
+
+    <!-- 3. المحتوى الرئيسي -->
+    <main id="main-experience" class="hidden">
+        <header class="sticky-header">
+            <div class="header-actions">
+                <button id="theme-toggle-btn" class="icon-btn">🎨</button>
+                <button id="save-page-btn" class="icon-btn">⬇</button>
+            </div>
+            <div class="brand-info">
+                <span class="studio-name">Designer Mahmoud Nasser </span>
+                <span class="exp-name">FOREVER YOURS</span>
+            </div>
+        </header>
+
+        <button id="side-music-btn" class="floating-side-music">♫</button>
+
+        <!-- 01 حكايتنا -->
+        <section class="content-section">
+            <div class="card-box">
+                <div class="card-top-row">
+                    <span class="en-label">OUR STORY</span><span class="sec-num">01</span>
+                    <img src="photo1.jpg" class="mini-avatar" onerror="this.style.display='none'">
+                </div>
+                <h2 class="section-heading">حكايتنا</h2>
+                <p class="section-sub">من أول نظرة... إلى كل يوم معك</p>
+                <div class="accent-bar"></div>
+            </div>
+            <div class="timeline-wrapper">
+                <div class="timeline-line"></div>
+                <div class="timeline-item"><div class="timeline-dot"></div><div class="card-box"><div class="card-meta"><span class="date-tag">٣٠ يناير ٢٠٢٥</span><span class="sec-num">01</span></div><h3 class="card-title">أول لقاء</h3><p class="card-body">لم أكن أعرف أن مجرد رسالة صغيرة ستتحول إلى أطول قصة أعيشها في حياتي. بدأ كل شيء بهدوء.</p></div></div>
+                <div class="timeline-item"><div class="timeline-dot"></div><div class="card-box"><div class="card-meta"><span class="date-tag">بداية الحكاية</span><span class="sec-num">02</span></div><h3 class="card-title">أول ضحكة مشتركة</h3><p class="card-body">اكتشفنا أننا نضحك على الشيء نفسه، وأن الصمت بيننا ليس صمتاً، بل لغة أخرى نفهمها جيداً.</p></div></div>
+                <div class="timeline-item"><div class="timeline-dot"></div><div class="card-box"><div class="card-meta"><span class="date-tag">لحظة اعتراف</span><span class="sec-num">03</span></div><h3 class="card-title">أول مرة قلتُ فيها أحبك</h3><p class="card-body">كنتُ خائفاً من الكلمة، لكنك جعلتها تبدو أخف من الهواء وأثقل من أي شيء عرفته.</p></div></div>
+                <div class="timeline-item"><div class="timeline-dot"></div><div class="card-box"><div class="card-meta"><span class="date-tag">سهر الليالي</span><span class="sec-num">04</span></div><h3 class="card-title">ليل آخر متأخرين</h3><p class="card-body">بقينا نتكلم حتى طلع الفجر. لم يكن هناك شيء مهم نقوله، لكن كل كلمة كانت مهمة.</p></div></div>
+                <div class="timeline-item"><div class="timeline-dot"></div><div class="card-box"><div class="card-meta"><span class="date-tag">اليوم</span><span class="sec-num">05</span></div><h3 class="card-title">وعد لا ينتهي</h3><p class="card-body">كل يوم أختارك من جديد. ليس لأن القصة انتهت، بل لأن أجمل فصولها لم يُكتب بعد.</p></div></div>
+            </div>
+        </section>
+
+        <!-- 02 ذكرياتنا -->
+        <section class="content-section">
+            <div class="sec-header-row"><span class="en-label">OUR MEMORIES</span><span class="sec-num">02</span></div>
+            <h2 class="section-heading">ذكرياتنا</h2>
+            <p class="section-sub">لحظات صغيرة... صارت كبيرة في الذاكرة</p>
+            <div class="memories-grid">
+                <div class="memory-card"><img src="photo1.jpg" onerror="this.src='https://placeholder.com'"><div class="memory-overlay"><span class="mem-tag">01 · البداية</span><h4>أول مرة</h4><p>المكان الذي بدأت منه الحكاية...</p></div></div>
+                <div class="memory-card"><img src="photo2.jpg" onerror="this.src='https://placeholder.com'"><div class="memory-overlay"><span class="mem-tag">02 · فرحة</span><h4>ضحكة لا تُنسى</h4><p>صورة لم تكن مقصودة، لكنها المفضلة.</p></div></div>
+                <div class="memory-card"><img src="photo3.jpg" onerror="this.src='https://placeholder.com'"><div class="memory-overlay"><span class="mem-tag">03 · سهر</span><h4>آخر الليل</h4><p>طريق العودة وحديث لا يمل.</p></div></div>
+                <div class="memory-card"><img src="photo4.jpg" onerror="this.src='https://placeholder.com'"><div class="memory-overlay"><span class="mem-tag">04 · تفاصيل</span><h4>يوم عادي جداً</h4><p>لكنه كان جميلاً لأنك كنتِ فيه.</p></div></div>
+                <div class="memory-card"><img src="photo5.jpg" onerror="this.src='https://placeholder.com'"><div class="memory-overlay"><span class="mem-tag">05 · تذكار</span><h4>هدية صغيرة</h4><p>فرحتك بها كانت أغلى من أي شيء.</p></div></div>
+                <div class="memory-card"><img src="photo6.jpg" onerror="this.src='https://placeholder.com'"><div class="memory-overlay"><span class="mem-tag">06 · اليوم</span><h4>معاً، دائماً</h4><p>صورة نحبها، وذكرى نعيدها كل يوم.</p></div></div>
+            </div>
+        </section>
+
+        <!-- 03 رسالة حب -->
+        <section class="content-section">
+            <div class="sec-header-row"><span class="en-label">A LETTER FOR YOU</span><span class="sec-num">03</span></div>
+            <h2 class="section-heading">رسالة حب</h2>
+            <div id="love-letter-env" class="wax-envelope-box">
+                <div class="wax-flap"></div>
+                <div class="wax-seal">Y . M</div>
+                <button id="open-letter-btn" class="primary-btn mt-btn">✉ افتحي الظرف</button>
+                <p class="small-hint">في داخلها شيء كُتب لكِ وحدك</p>
+            </div>
+            <div id="love-letter-paper" class="letter-paper hidden">
+                <div class="paper-top"><span class="en-tiny">MY DEAREST</span><span>✧</span></div>
+                <h3 class="paper-title">إليكِ، يا صاحبة أجمل حكاية...</h3>
+                <p>لا أعرف من أين أبدأ، فكلماتي كلها تعرف طريقها إليكِ منذ زمن طويل. لكن اليوم أريدها أن تقف هنا، لتقول لكِ شيئاً واحداً بسيطاً: شكراً لأنكِ اخترتِني.</p>
+                <p>أحببتُ فيكِ التفاصيل التي لا يراها أحد: طريقة ضحككِ قبل أن تكملي الجملة، وهدوءكِ حين تتعبين، وثقتكِ بي حين أضعف أنا.</p>
+                <p>وعدي لكِ أن أكون كما أحببتِني: صادقاً حين تُصدقينني، سنداً حين تحتاجينني، وشريكاً لا يملّ من تفاصيلك مهما طالت الأيام.</p>
+                <p class="signature">بكل الحب، يوسف ♥</p>
+            </div>
+        </section>
+
+        <!-- 04 وقتنا معاً -->
+        <section class="content-section">
+            <div class="sec-header-row"><span class="en-label">OUR TIME</span><span class="sec-num">04</span></div>
+            <h2 class="section-heading">وقتنا معاً</h2>
+            <p class="section-sub">كل ثانية معكِ تستحق أن تُحصى</p>
+            <div class="counter-grid">
+                <div class="counter-card"><span id="cnt-hours" class="cnt-num">00</span><span class="cnt-label">ساعة</span></div>
+                <div class="counter-card"><span id="cnt-days" class="cnt-num">00</span><span class="cnt-label">يوم</span></div>
+                <div class="counter-card"><span id="cnt-secs" class="cnt-num">00</span><span class="cnt-label">ثانية</span></div>
+                <div class="counter-card"><span id="cnt-mins" class="cnt-num">00</span><span class="cnt-label">دقيقة</span></div>
+            </div>
+            <p class="en-sub center-txt">SINCE 30 JAN 2025</p>
+            <p class="section-sub center-txt">ومازال العدّاد يمشي...</p>
+        </section>
+
+        <!-- 05 لحظاتنا -->
+        <section class="content-section">
+            <div class="sec-header-row"><span class="en-label">OUR MOMENTS</span><span class="sec-num">05</span></div>
+            <h2 class="section-heading">لحظاتنا</h2>
+            <p class="section-sub">صوتكِ، وصورنا، وأشياء لا تُقال إلا هنا</p>
+            <div class="card-box">
+                <video controls poster="photo1.jpg" class="moment-video"><source src="video.mp4" type="video/mp4"></video>
+                <h3 class="card-title">لحظة لنا</h3>
+                <p class="card-body">الفيديو الذي اخترتُه لكِ... كل مرة أشاهد فيه شيئاً جديداً.</p>
+            </div>
+            <div class="card-box">
+                <div class="audio-row">
+                    <button id="card-play-btn" class="circle-play">▷</button>
+                    <div class="song-details"><h4>Titanic</h4><div class="progress-bar"><div class="progress-fill"></div></div></div>
+                </div>
+                <p class="card-body center-txt">الأغنية التي طلبتِها — The song you requested .</p>
+            </div>
+        </section>
+
+        <!-- 06 رسالة سرية -->
+        <section class="content-section">
+            <div class="sec-header-row"><span class="en-label">JUST FOR YOU</span><span class="sec-num">♥ 06</span></div>
+            <h2 class="section-heading">رسالة سرية</h2>
+            <p class="section-sub">تلميح: تاريخ ميلادك</p>
+            <div id="secret-lock-box" class="card-box secret-box">
+                <div>🔒</div>
+                <p class="card-body">أدخلي كلمة السر لفتح هذه الرسالة المخفية</p>
+                <input type="text" id="secret-pass-input" class="secret-input" placeholder="كلمة السر...">
+                <button id="unlock-secret-btn" class="primary-btn">افتح الرسالة</button>
+            </div>
+            <div id="secret-revealed-box" class="card-box secret-box hidden">
+                <div>🛡️</div>
+                <h3 class="card-title">فتحتِ القلب الصغير</h3>
+                <p class="card-body">لو قرأتِ هذا، فاعلمي أنني اخترتُكِ في كل نسخة من حياتي. أحبكِ أكثر مما تستطيع هذه الكلمات أن تقول، وأقل مما سأقوله لكِ غداً.</p>
+            </div>
+        </section>
+
+        <!-- 07 مفاجأة صغيرة -->
+        <section class="content-section">
+            <div class="sec-header-row"><span class="en-label">ONE LAST THING</span><span class="sec-num">07</span></div>
+            <h2 class="section-heading">مفاجأة صغيرة</h2>
+            <div id="gift-closed-box" class="gift-box">
+                <div class="gift-icon-circle">🎁</div>
+                <p class="en-sub">A LITTLE SURPRISE ♥</p>
+                <p class="small-hint">اضغط على الصندوق</p>
+            </div>
+            <div id="gift-question-box" class="gift-stage hidden">
+                <div>✧</div>
+                <h3 class="big-question">هل تبقين معي في كل فصل قادم؟</h3>
+                <div class="choice-buttons">
+                    <button id="yes-btn" class="primary-btn">♥ بالطبع</button>
+                    <button id="no-btn" class="outline-btn">لن أقولها</button>
+                </div>
+            </div>
+            <div id="gift-accepted-box" class="gift-stage hidden">
+                <div class="cute-svg-wrap">
+                    <!-- القلب الوردي النابض فوقهم -->
+                    <svg class="pulse-pink-heart" viewBox="0 0 32 32" width="38" height="38">
+                        <path fill="#f79bb4" d="M16 28.5C16 28.5 3 20.2 3 11.2C3 6.8 6.4 3.5 10.5 3.5C13 3.5 15.1 4.8 16 6.7C16.9 4.8 19 3.5 21.5 3.5C25.6 3.5 29 6.8 29 11.2C29 20.2 16 28.5 16 28.5Z"/>
+                    </svg>
+                    <!-- رسمة القطة والأرنب المتعانقين -->
+                    <svg class="couple-svg" viewBox="0 0 200 120" width="165" height="100">
+                        <!-- القطة البيضاء (شمال) -->
+                        <g class="cat-char">
+                            <path d="M48 45 L42 22 L62 36 Z" fill="#ffffff"/>
+                            <path d="M88 45 L94 22 L74 36 Z" fill="#ffffff"/>
+                            <ellipse cx="68" cy="65" rx="30" ry="26" fill="#ffffff"/>
+                            <ellipse cx="68" cy="96" rx="24" ry="18" fill="#ffffff"/>
+                            <!-- عيون وخدود القطة -->
+                            <path d="M54 62 Q58 58 62 62" stroke="#3a1d28" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+                            <path d="M74 62 Q78 58 82 62" stroke="#3a1d28" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+                            <ellipse cx="51" cy="68" rx="4.5" ry="2.5" fill="#f7a8b8" opacity="0.75"/>
+                            <ellipse cx="85" cy="68" rx="4.5" ry="2.5" fill="#f7a8b8" opacity="0.75"/>
+                            <path d="M64 68 Q68 72 72 68" stroke="#3a1d28" stroke-width="2" fill="none" stroke-linecap="round"/>
+                        </g>
+                        <!-- الأرنب الأبيض (يمين - بيميل على القطة بحنان) -->
+                        <g class="bunny-char">
+                            <ellipse cx="122" cy="26" rx="6.5" ry="20" transform="rotate(-10 122 26)" fill="#ffffff"/>
+                            <ellipse cx="140" cy="26" rx="6.5" ry="20" transform="rotate(8 140 26)" fill="#ffffff"/>
+                            <ellipse cx="140" cy="27" rx="3" ry="13" transform="rotate(8 140 27)" fill="#f7a8b8" opacity="0.6"/>
+                            <ellipse cx="130" cy="66" rx="28" ry="25" fill="#ffffff"/>
+                            <ellipse cx="128" cy="96" rx="23" ry="18" fill="#ffffff"/>
+                            <!-- عيون وخدود الأرنب -->
+                            <path d="M117 63 Q121 59 125 63" stroke="#3a1d28" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+                            <path d="M135 63 Q139 59 143 63" stroke="#3a1d28" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+                            <ellipse cx="114" cy="69" rx="4.5" ry="2.5" fill="#f7a8b8" opacity="0.75"/>
+                            <ellipse cx="146" cy="69" rx="4.5" ry="2.5" fill="#f7a8b8" opacity="0.75"/>
+                            <circle cx="130" cy="67" r="2" fill="#f79bb4"/>
+                        </g>
+                    </svg>
+                </div>
+                <h3 class="section-heading">اخترتِني مرّة أخرى</h3>
+                <p class="card-body">هذه هي الإجابة التي كنتُ أتمناها. خذي معكِ هذا القلب الصغير، ودعيه يذكّركِ دائماً أن هناك من يختاركِ كل يوم.</p>
+            </div>
+        </section>
+
+        <!-- 08 لعبة الذكريات -->
+        <section class="content-section">
+            <div class="sec-header-row"><span class="en-label">THE END</span><span class="sec-num">08</span></div>
+            <div class="cute-svg-wrap" style="transform: scale(0.85); margin-bottom: 4px;">
+                <svg class="pulse-pink-heart" viewBox="0 0 32 32" width="32" height="32">
+                    <path fill="#f79bb4" d="M16 28.5C16 28.5 3 20.2 3 11.2C3 6.8 6.4 3.5 10.5 3.5C13 3.5 15.1 4.8 16 6.7C16.9 4.8 19 3.5 21.5 3.5C25.6 3.5 29 6.8 29 11.2C29 20.2 16 28.5 16 28.5Z"/>
+                </svg>
+                <svg class="couple-svg" viewBox="0 0 200 120" width="140" height="85">
+                    <g class="cat-char">
+                        <path d="M48 45 L42 22 L62 36 Z" fill="#ffffff"/>
+                        <path d="M88 45 L94 22 L74 36 Z" fill="#ffffff"/>
+                        <ellipse cx="68" cy="65" rx="30" ry="26" fill="#ffffff"/>
+                        <ellipse cx="68" cy="96" rx="24" ry="18" fill="#ffffff"/>
+                        <path d="M54 62 Q58 58 62 62" stroke="#3a1d28" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+                        <path d="M74 62 Q78 58 82 62" stroke="#3a1d28" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+                        <ellipse cx="51" cy="68" rx="4.5" ry="2.5" fill="#f7a8b8" opacity="0.75"/>
+                        <ellipse cx="85" cy="68" rx="4.5" ry="2.5" fill="#f7a8b8" opacity="0.75"/>
+                        <path d="M64 68 Q68 72 72 68" stroke="#3a1d28" stroke-width="2" fill="none" stroke-linecap="round"/>
+                    </g>
+                    <g class="bunny-char">
+                        <ellipse cx="122" cy="26" rx="6.5" ry="20" transform="rotate(-10 122 26)" fill="#ffffff"/>
+                        <ellipse cx="140" cy="26" rx="6.5" ry="20" transform="rotate(8 140 26)" fill="#ffffff"/>
+                        <ellipse cx="140" cy="27" rx="3" ry="13" transform="rotate(8 140 27)" fill="#f7a8b8" opacity="0.6"/>
+                        <ellipse cx="130" cy="66" rx="28" ry="25" fill="#ffffff"/>
+                        <ellipse cx="128" cy="96" rx="23" ry="18" fill="#ffffff"/>
+                        <path d="M117 63 Q121 59 125 63" stroke="#3a1d28" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+                        <path d="M135 63 Q139 59 143 63" stroke="#3a1d28" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+                        <ellipse cx="114" cy="69" rx="4.5" ry="2.5" fill="#f7a8b8" opacity="0.75"/>
+                        <ellipse cx="146" cy="69" rx="4.5" ry="2.5" fill="#f7a8b8" opacity="0.75"/>
+                        <circle cx="130" cy="67" r="2" fill="#f79bb4"/>
+                    </g>
+                </svg>
+            </div>
+            <h2 class="section-heading">لعبة الذكريات</h2>
+            <p class="section-sub">قلّبي البطاقات، ولاقِي كل ذكرى مع زيّها.</p>
+            <div id="memory-grid" class="memory-game-grid"></div>
+            <p id="game-status-text" class="small-hint center-txt">ابدأي</p>
+            <div id="game-win-box" class="win-box hidden">
+                <h3>✨ كل الذكريات اتلاقتها! ✨</h3>
+                <p id="moves-count-text" class="card-body"></p>
+                <button id="restart-game-btn" class="outline-btn">↻ العب تاني</button>
+            </div>
+        </section>
+
+        <!-- الخاتمة -->
+        <footer class="fin-footer">
+            <p class="en-sub">♥ F I N ♥</p>
+            <h3 class="final-quote">صُممت هذه التجربة للحظة واحدة... لحظة انتباهكِ.</h3>
+            <p class="en-sub">Designer Mahmoud Nasser </p>
+            <div class="footer-btns">
+                <button id="scroll-top-btn" class="outline-btn">↑ العودة إلى البداية</button>
+                <button id="share-btn" class="outline-btn">🔗 شارك التجربة</button>
+            </div>
+        </footer>
+
+        <!-- مشغل الموسيقى السفلي -->
+        <div id="bottom-music-bar" class="bottom-music-bar">
+            <button class="bar-sound-btn">🔊</button>
+            <span class="track-name">Titanic — The song you requested </span>
+            <div id="equalizer" class="eq-bars"><span></span><span></span><span></span><span></span></div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
